@@ -33,4 +33,4 @@ Ready to optimize your system? Get the latest version of the utility from the re
 👉 **[Download from Releases](../../releases)**
 
 Simply download the latest executable from the releases section and run it on your Windows machine to start freeing up your disk space and RAM.
-            
+             
